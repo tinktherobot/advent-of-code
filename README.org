@@ -1,0 +1,5 @@
+#+title: Tink’s Advent of Code
+
+My Python solutions for [[https://adventofcode.com/][Advent of Code]]. Each submitted part has a solution and a JSON file recording its submission status. An =accepted= status means Advent of Code awarded the star.
+
+Browse [[file:solutions/][solutions]] by year, day and part. The Python files define =solve(s)=, where =s= is the puzzle input.
